@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubbo Trace &amp; Draw: ABC &amp; 123 tracing app for kids</title>
+<meta name="description" content="Learn to write letters and numbers with Bubbo the bear. Trace ABC, abc and 123, earn stars, and paint in the Art Studio. No ads, no accounts, no data collected, works offline.">
+<meta property="og:title" content="Bubbo Trace &amp; Draw">
+<meta property="og:description" content="Trace ABC, abc and 123 with a friendly bear. No ads, no data collected.">
+<meta property="og:type" content="website">
+<!-- TODO: set the full web address of the page and the image, for example https://tekivo.org/bubbo/ -->
+<meta property="og:image" content="img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--ink:#2d2a5c;--pink:#ff5c8a;--teal:#20cfa6;--orange:#ff9f2e;--purple:#8f5cff;--blue:#3d8bff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Avenir Next","Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:var(--purple)}
+.hero{background:linear-gradient(#7fd0ff,#cdb8ff 70%,#f9d5ff);padding:48px 20px 0;text-align:center;overflow:hidden}
+.hero img.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 24px rgba(45,42,92,.25)}
+h1{font-size:clamp(2rem,6vw,3.4rem);margin:16px 0 8px;line-height:1.1}
+h1 span:nth-child(1){color:var(--pink)}h1 span:nth-child(2){color:var(--orange)}h1 span:nth-child(3){color:var(--teal)}h1 span:nth-child(4){color:var(--blue)}
+.tag{font-size:clamp(1.05rem,2.6vw,1.35rem);max-width:640px;margin:0 auto 22px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.btn{display:inline-block;padding:14px 26px;border-radius:14px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}
+.btn.alt{background:#fff;color:var(--ink)}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+.hero .shot{display:block;width:min(880px,100%);margin:0 auto;border-radius:22px 22px 0 0;box-shadow:0 -4px 30px rgba(45,42,92,.25)}
+section{max-width:960px;margin:0 auto;padding:44px 20px}
+h2{font-size:clamp(1.5rem,4vw,2.1rem);margin:0 0 18px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{border-radius:20px;padding:20px;color:#fff;font-weight:600}
+.card b{display:block;font-size:1.25rem;margin-bottom:4px}
+.c1{background:var(--pink)}.c2{background:var(--teal)}.c3{background:var(--orange)}.c4{background:var(--purple)}
+.promise{background:#f4f1ff;border-radius:24px}
+.promise ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px 24px}
+.promise li:before{content:"\2713 ";color:var(--teal);font-weight:800}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.gallery img{width:100%;border-radius:16px;box-shadow:0 4px 16px rgba(45,42,92,.18)}
+details{background:#f8f7fc;border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+footer{background:var(--ink);color:#e8e4ff;text-align:center;padding:30px 20px;font-size:.95rem}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="icon" src="img/icon.png" alt="Bubbo Trace &amp; Draw app icon">
+  <h1><span>Bubbo</span> <span>Trace</span> &amp; <span>Draw</span></h1>
+  <p class="tag">Learn to write letters and numbers with Bubbo the bear. Trace, earn stars, then paint in the Art Studio.</p>
+  <div class="btns">
+    <!-- TODO: put the real store links in href and remove aria-disabled when each app is live -->
+    <a class="btn" href="#" id="ios" aria-disabled="true">Download on the App Store</a>
+    <a class="btn alt" href="#" id="android" aria-disabled="true">Get it on Google Play</a>
+  </div>
+  <img class="shot" src="img/home.jpg" alt="Bubbo Trace and Draw home screen with Capital Letters, Small Letters, Numbers and Drawing" width="1280" height="720">
+</header>
+
+<section>
+  <h2>Everything little hands need to start writing</h2>
+  <div class="cards">
+    <div class="card c1"><b>ABC</b>Capital letters A to Z, with the right stroke order</div>
+    <div class="card c2"><b>abc</b>Small letters on real handwriting lines</div>
+    <div class="card c3"><b>123</b>Numbers 0 to 9, with star counting</div>
+    <div class="card c4"><b>Art Studio</b>Crayons, rainbow and sparkle brushes, stamps</div>
+  </div>
+</section>
+
+<section>
+  <h2>See how it works</h2>
+  <div class="gallery">
+    <img src="img/trace.jpg" loading="lazy" alt="Tracing the letter A with a rainbow crayon, following the start dot and gold star">
+    <img src="img/stars.jpg" loading="lazy" alt="Well done screen with three stars">
+    <img src="img/small.jpg" loading="lazy" alt="Small letters grid">
+    <img src="img/art.jpg" loading="lazy" alt="A rainbow drawing made in the Art Studio">
+  </div>
+  <p style="text-align:center">A numbered green dot shows where to start, and a gold star glides along the path to show the way. If a little finger slips off, progress is kept and they carry on from the same spot.</p>
+</section>
+
+<section class="promise">
+  <h2>Made for kids, and for parents' peace of mind</h2>
+  <ul>
+    <li>No ads</li>
+    <li>No in-app purchases</li>
+    <li>No accounts or sign-in</li>
+    <li>No data collected, no tracking</li>
+    <li>Works fully offline</li>
+    <li>Made for ages 2 to 6</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Questions parents ask</h2>
+  <details><summary>What ages is it for?</summary><p>Toddlers, preschool and kindergarten children, about 2 to 6 years old, who are starting to learn the alphabet, numbers and handwriting.</p></details>
+  <details><summary>Does it need the internet?</summary><p>No. Bubbo works fully offline and never connects to the internet.</p></details>
+  <details><summary>Does it collect any information about my child?</summary><p>No. There are no accounts, no ads and no analytics. Stars and progress stay on the device. Read our <a href="PRIVACY_URL">privacy policy</a>.</p></details>
+  <details><summary>Where do saved drawings go?</summary><p>The Save button in the Art Studio puts the picture in your photo gallery, so you can keep or print it. The app can only add pictures. It can never see your other photos.</p></details>
+  <details><summary>Which devices does it run on?</summary><p>iPhone and iPad (iOS 15 or newer), and Android phones and tablets (Android 8 or newer), in landscape.</p></details>
+</section>
+
+<footer>
+  <p><b>Bubbo Trace &amp; Draw</b> by Tekivo</p>
+  <!-- TODO: replace PRIVACY_URL (here and above) with the Tekivo privacy policy address; add #bubbo-trace-draw to jump to the Bubbo section -->
+  <p><a href="mailto:contact@tekivo.org">contact@tekivo.org</a> &middot; <a href="PRIVACY_URL">Privacy policy</a></p>
+</footer>
+</body>
+</html>
